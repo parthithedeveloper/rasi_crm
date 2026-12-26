@@ -2,9 +2,11 @@
 
 Rasi CRM is a sales workspace for leads, contacts, opportunities, and team management. The Laravel API and React application run independently. The frontend uses versioned JSON requests and Sanctum cookie sessions.
 
+For a fresh device, start with the [setup guide](../SETUP.md). The steps below are for a native install.
+
 ## Requirements
 
-- PHP 8.4 recommended, with Composer 2 and the PDO MySQL, mbstring, XML, OpenSSL and cURL extensions. The feature suite also uses PDO SQLite.
+- PHP 8.4.1 or newer in a compatible release series for the committed lockfile, with Composer 2 and the PDO MySQL, mbstring, XML, OpenSSL and cURL extensions. The feature suite also uses PDO SQLite.
 - MySQL 8 and a database account scoped to the CRM schema.
 - Node.js 22.12 or newer in a supported release line, with npm.
 

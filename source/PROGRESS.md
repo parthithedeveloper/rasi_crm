@@ -48,3 +48,8 @@
 - Refreshed Leads, Contacts, and Opportunities with clickable rows, clearer record identities, status and stage badges, a result count, and a filter reset. Opportunity rows show probability and the expected close date.
 - Added responsive list cards, a dashboard revenue summary, a direct link to the Kanban board, rebuilt charts, and more scannable recent activity.
 - Inspected desktop and mobile Chrome captures. All four views fit at 360, 390, 768, 1024, and 1440 pixels. Browser integration, direct Kanban navigation, row dialogs, filter reset, the production build, and all 9 Laravel tests passed.
+
+## Fresh-device setup
+
+- Added a root setup guide, Claude Code instructions for the `setup` request, and a Docker Compose workflow that installs dependencies, seeds a dedicated local database, starts both apps, and runs the verification checks.
+- Docker Compose validated the configuration. The shell workflow checks covered initial setup and preserving generated configuration on rerun. The Laravel tests and frontend build passed natively. Starting the container stack requires Docker Engine or Docker Desktop on the target device.
